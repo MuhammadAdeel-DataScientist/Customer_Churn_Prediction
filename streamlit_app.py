@@ -197,6 +197,6 @@ with tab3:
     - **Target:** `Churn` (Yes/No)  
     - **Imbalanced:** Handled via SMOTE  
     """)
-    st.image("results/confusion_matrix.png", caption="Model Performance Matrix", use_container_width=True)
+    st.image("results/confusion_matrix.png", caption="Model Performance Matrix", use_column_width=True)
     st.markdown("---")
     st.caption("High interpretability with precision: ~0.81 and recall: ~0.86.")
